@@ -1,0 +1,428 @@
+/* إعدادات عامة */
+body {
+  margin: 0;
+  background: #F5EFE6; /* بيج كريمي */
+  color: #2E2E2E;
+  font-family: "Tajawal", sans-serif;
+}
+
+/* الهيدر */
+header {
+  background: #000;
+  color: #fff;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #E8E0D2;
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.title {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+/* الصفحات */
+.page {
+  padding: 25px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.hidden {
+  display: none;
+}
+
+/* البطاقات */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.card {
+  background: #D9D9D9;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  cursor: pointer;
+  border: 1px solid #BFBFBF;
+  transition: 0.2s;
+}
+
+.card:hover {
+  background: #CFCFCF;
+}
+
+.card-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #000;
+}
+
+/* أزرار */
+.btn-primary {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  background: #000;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.btn-primary:hover {
+  background: #2E2E2E;
+}
+
+.back-btn {
+  width: auto;
+  padding: 10px 20px;
+  margin-bottom: 20px;
+}
+
+/* صناديق */
+.card-box {
+  background: #D9D9D9;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #BFBFBF;
+  margin-bottom: 20px;
+}
+
+/* المنتجات */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 12px;
+}
+
+.product-card {
+  background: #F5EFE6;
+  border: 1px solid #BFBFBF;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.product-card:hover {
+  background: #E8E0D2;
+}
+
+/* السلة */
+.cart-list {
+  max-height: 350px;
+  overflow-y: auto;
+  margin-bottom: 12px;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #BFBFBF;
+  font-size: 14px;
+}
+
+.qty-btn {
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+  background: #000;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+/* تبويبات لوحة المالك */
+.owner-tabs {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.owner-tab-btn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  background: #D9D9D9;
+  border: 1px solid #000;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.owner-tab-btn.active {
+  background: #000;
+  color: #fff;
+}
+
+.owner-tab {
+  background: #D9D9D9;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #BFBFBF;
+}
+
+/* الجداول */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background: #F5EFE6;
+}
+
+th, td {
+  border: 1px solid #BFBFBF;
+  padding: 8px;
+  font-size: 14px;
+}
+
+th {
+  background: #D9D9D9;
+}
+
+/* نافذة التفاصيل */
+.modal {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.4);
+  align-items: center;
+  justify-content: center;
+  display: none; /* مهم */
+}
+
+.modal.show {
+  display: flex;
+}
+
+
+.modal-content {
+  background: #fff;
+  width: 400px;
+  padding: 20px;
+  border-radius: 10px;
+  position: relative;
+}
+
+.close-btn {
+  position: absolute;
+  top: 8px;
+  left: 12px;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.status-select {
+  width: 100%;
+  padding: 10px;
+  margin: 12px 0;
+  border-radius: 8px;
+  border: 1px solid #BFBFBF;
+}
+.owner-dashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.stat-box {
+  background: #D9D9D9;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #BFBFBF;
+}
+
+.stat-box h3 {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.stat-box p {
+  font-size: 20px;
+  font-weight: bold;
+}
+.modal {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.4);
+  align-items: center;
+  justify-content: center;
+  display: none;
+}
+
+.modal.show {
+  display: flex;
+}
+/* جدول التقارير */
+.report-box table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.report-box th {
+  background: #f2f2f2;
+  padding: 10px;
+  border: 1px solid #ccc;
+  font-weight: bold;
+}
+
+.report-box td {
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+.report-box tr:nth-child(even) {
+  background: #fafafa;
+}
+.report-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.report-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.report-card h3 {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+.report-card p {
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+}
+.report-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.report-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  border: 1px solid #e5e5e5;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+  transition: 0.2s;
+}
+
+.report-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+}
+
+.report-card .icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.report-card h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.report-card p {
+  font-size: 22px;
+  font-weight: bold;
+  color: #222;
+}
+
+.report-card div {
+  font-size: 16px;
+  color: #444;
+}
+.report-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.report-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  border: 1px solid #e5e5e5;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.05);
+}
+
+.report-card .icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.report-card h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.report-card p {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+@media print {
+  .back-btn,
+  header,
+  .print-buttons {
+    display: none !important;
+  }
+}
+.floating-btn {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 60px;
+  height: 60px;
+  background: #000;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  z-index: 9999;
+}
+
+.floating-btn img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}

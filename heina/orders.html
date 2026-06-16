@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>الطلبات</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="auth.js"></script>
+  <script defer src="orders.js"></script>
+</head>
+
+<body onload="checkLogin()">
+
+<header style="padding: 15px; background:#f5f5f5;">
+  <button onclick="goBack()" style="padding:8px 15px; background:#ddd; border:none; border-radius:5px;">
+    ← رجوع
+  </button>
+  <h2 style="text-align:center;">الطلبات</h2>
+</header>
+
+<div id="ordersList" style="padding:20px;"></div>
+
+</body>
+</html>

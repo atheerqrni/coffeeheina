@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>المنيو</title>
+
+  <style>
+    body {
+      font-family: Tahoma;
+      margin: 0;
+      display: flex;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    /* القائمة الجانبية */
+    #cartSidebar {
+      width: 320px;
+      background: #fff;
+      border-left: 2px solid #ddd;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    #cartSidebar h3 {
+      margin-top: 0;
+    }
+
+    #cartItems {
+      flex: 1;
+      overflow-y: auto;
+      margin-bottom: 20px;
+    }
+
+    .cart-item {
+      display: flex;
+      justify-content: space-between;
+      padding: 8px 0;
+      border-bottom: 1px solid #eee;
+    }
+
+    #finishBtn {
+      padding: 12px;
+      background: #000;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    /* منطقة المنتجات */
+    #productsArea {
+      flex: 1;
+      padding: 20px;
+      overflow-y: auto;
+      background: #f7f7f7;
+    }
+
+    .product-card {
+      background: #fff;
+      padding: 15px;
+      border-radius: 12px;
+      border: 1px solid #ddd;
+      margin-bottom: 15px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .product-card img {
+      width: 70px;
+      height: 70px;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- منطقة المنتجات -->
+  <div id="productsArea">
+    <h2>المنيو</h2>
+    <div id="productsGrid"></div>
+  </div>
+
+  <!-- السلة الجانبية -->
+  <div id="cartSidebar">
+    <h3>طلبك</h3>
+    <div id="cartItems"></div>
+
+    <h3>الإجمالي: <span id="total">0</span> ر.س</h3>
+
+    <button id="finishBtn">إنهاء الطلب</button>
+  </div>
+
+  <script src="menu.js"></script>
+
+</body>
+</html>

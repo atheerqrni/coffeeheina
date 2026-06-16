@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>كوفي حيّنا — الصفحة الرئيسية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <div class="logo">ح</div>
+  <div class="title">كوفي حيّنا</div>
+</header>
+
+<div class="page">
+
+  <h2 class="home-title">الصفحة الرئيسية</h2>
+
+  <div class="grid">
+
+    <a href="menu.html" class="card">
+      <div class="card-title">المنيو</div>
+    </a>
+
+    <a href="pos.html" class="card">
+      <div class="card-title">الكاشير</div>
+    </a>
+
+    <a href="orders.html" class="card">
+      <div class="card-title">الطلبات</div>
+    </a>
+
+    <a href="reports.html" class="card">
+      <div class="card-title">التقارير المالية</div>
+    </a>
+
+  </div>
+
+</div>
+
+</body>
+</html>
+<a href="admin.html" class="floating-btn">
+  <img id="circleLogo" src="logo.png" alt="logo" />
+</a>
+
+<style>
+.floating-btn {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 60px;
+  height: 60px;
+  background: #000;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+.floating-btn img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+</style>
+
+<script>
+  // تحميل لوقو الدائرة من التخزين
+  const savedLogo = localStorage.getItem("circleLogo");
+  if (savedLogo) {
+    document.getElementById("circleLogo").src = savedLogo;
+  }
+</script>

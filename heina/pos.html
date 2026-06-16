@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>الكاشير</title>
+
+  <style>
+    body {
+      font-family: Tahoma;
+      padding: 20px;
+      background: #f7f7f7;
+      margin: 0;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    /* شبكة المنتجات */
+    #productsGrid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+      gap: 12px;
+      margin-bottom: 25px;
+    }
+
+    .product-card {
+      background: #fff;
+      padding: 12px;
+      border-radius: 10px;
+      border: 1px solid #ddd;
+      text-align: center;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .product-card:hover {
+      transform: scale(1.05);
+      border-color: #999;
+    }
+
+    .product-card h4 {
+      margin: 8px 0 5px;
+      font-size: 16px;
+      color: #333;
+    }
+
+    .product-card p {
+      margin: 0;
+      color: #666;
+      font-size: 14px;
+    }
+
+    /* السلة */
+    #cartList {
+      background: #fff;
+      padding: 15px;
+      border-radius: 10px;
+      border: 1px solid #ddd;
+      margin-bottom: 15px;
+    }
+
+    .cart-item {
+      display: flex;
+      justify-content: space-between;
+      padding: 8px 0;
+      border-bottom: 1px solid #eee;
+      font-size: 15px;
+    }
+
+    .cart-item:last-child {
+      border-bottom: none;
+    }
+
+    /* الإجمالي */
+    h3 {
+      margin-top: 20px;
+      color: #333;
+    }
+
+    /* خيارات الدفع */
+    .payment-box {
+      background: #fff;
+      padding: 12px;
+      border-radius: 10px;
+      border: 1px solid #ddd;
+      margin: 20px 0;
+      font-size: 16px;
+    }
+
+    .payment-box label {
+      margin-right: 15px;
+      cursor: pointer;
+    }
+
+    /* زر إتمام الطلب */
+    button {
+      width: 100%;
+      padding: 12px;
+      font-size: 18px;
+      background: #000;
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    button:disabled {
+      background: #777;
+      cursor: not-allowed;
+    }
+
+    button:hover:not(:disabled) {
+      background: #333;
+    }
+
+    /* زر الدائرة */
+    .floating-btn {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      width: 60px;
+      height: 60px;
+      background: #000;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+      z-index: 9999;
+    }
+
+    .floating-btn img {
+      width: 40px;
+      height: 40px;
+      object-fit: contain;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h2>نظام الكاشير</h2>
+
+  <div id="productsGrid"></div>
+
+  <h3>السلة</h3>
+  <div id="cartList"></div>
+
+  <h3>الإجمالي: <span id="total">0</span> ر.س</h3>
+
+  <div class="payment-box">
+    <label><input type="radio" name="payment" value="كاش" checked> كاش</label>
+    <label><input type="radio" name="payment" value="شبكة"> شبكة</label>
+  </div>
+
+  <button id="checkoutBtn" disabled>إتمام الطلب</button>
+
+  <!-- زر الدائرة -->
+  <a href="admin.html" class="floating-btn">
+    <img id="circleLogo" src="logo.png" alt="logo" />
+  </a>
+
+  <script src="auth.js"></script>
+  <script src="pos.js"></script>
+
+  <!-- تحميل اللوقو من التخزين -->
+  <script>
+    const savedLogo = localStorage.getItem("circleLogo");
+    if (savedLogo) {
+      document.getElementById("circleLogo").src = savedLogo;
+    }
+  </script>
+
+</body>
+</html>
